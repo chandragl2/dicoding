@@ -1,0 +1,15 @@
+body {
+  min-height: 800px;
+  border: 8px solid black;
+  display: flex;
+  justify-content: flex-start;
+  flex-direction: row;
+  /* align-items: center; */
+}
+
+.box {
+  width: 200px;
+  height: 100px;
+  background-color: chocolate;
+  font-size: 2.5rem;
+}

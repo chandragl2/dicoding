@@ -1,0 +1,74 @@
+flexbox
+
+justify content	: meletakkan child element agar berada di tengah secara horizontal, jarak antar child element setara, dsb. 
+
+container {
+  display: flex;
+  justify-content: flex-start | flex-end | center | space-between | space-around | space-evenly;
+}
+
+
+Flex-start	: peletakan child element akan dimulai dari main-start.
+Flex-end	: peletakan child element dimulai dari main-end.
+Center		: child element akan diletakkan di tengah parent child.
+Space-between	: child element akan tersusun secara merata, elemen pertama berada di tepi main-		  start 	          dan elemen kedua berada di tepi main-end. Jika child element lebih dari 		  dua, elemen 			  lainnya akan didistribusikan berada di tengah dengan jarak yang 			  sama.
+Space-around	: setiap child element akan memiliki panjang celah yang sama pada sisi horizontal.
+Space-evenly	: setiap child element akan memiliki jarak yang setara, termasuk jarak ke tepi main-start dan main-end.
+
+
+
+2. align itemss:Properti ini memiliki perilaku menempatkan flex items sepanjang cross axis. Bayangkan bahwa tingkah laku  		dari properti ini mirip dengan properti justify-content, tetapi mengatur child element dalam satu baris 		pada cross axis. 
+
+.container {
+  display: flex;
+  align-items: stretch | flex-start | flex-end | center | baseline;
+}
+
+
+Stretch		: melebar hingga memenuhi container dalam cross axis. Setiap child element akan memiliki nilai height yang 		  sama, meskipun isi konten berbeda.
+Flex-start	: setiap child element akan memiliki ukuran height sesuai dengan isi konten serta seluruhnya akan berada 		  di tepi cross-start.
+Flex-end	: setiap child element akan memiliki ukuran height sesuai dengan isi konten serta seluruhnya akan berada 		  di tepi cross-end.
+Center		: setiap child element memiliki ukuran height sesuai dengan isi konten dan secara vertikal posisi elemen 		  berada di tengah.
+Baseline	: nilai pada asalnya akan menyerupai flex-start. Namun, jika konten pertama pada masing-masing child 		  	  element memiliki ukuran height yang berbeda, child element lainnya akan menyesuaikan posisinya secara 		  cross axis dari cross-start.
+
+
+
+3. flex-direction : menentukan arah susunan flex items
+
+.container {
+  display: flex;
+  flex-direction: row | row-reverse | column | column-reverse;
+}
+
+
+Row		: flex items akan disusun secara horizontal dari kiri ke kanan.
+Row-reverse	: flex items akan disusun secara horizontal, tetapi berarah terbalik (kanan ke kiri).
+Column		: flex items akan disusun secara vertikal dari atas ke bawah.
+Column-reverse	: flex items akan disusun secara vertikal, tetapi dengan arah terbalik (bawah ke atas).
+
+
+
+4.flex wrap : membuat flex item lebih responsif
+
+
+.container {
+  display: flex;
+  flex-wrap: nowrap | wrap | wrap-reverse;
+}
+
+
+nowrap		: seluruh flex items hanya akan ditempatkan dalam satu baris meskipun sangat banyak jumlahnya.
+wrap		: nilai ini menyebabkan flex items akan diletakkan ke baris yang baru (berikutnya) sehingga menjadi multiple lines.
+wrap-reverse	: meskipun mirip dengan wrap, nilai ini akan menyebabkan beberapa flex items ditempatkan dengan menambahkan baris sebelumnya.
+
+
+
+5. flex shrink : membuat box resize secara otomatis ketika di responsif
+
+
+.item {
+  flex-shrink: 0; /* default is 1 */
+}
+
+
+6.flex grow 	: mengatur flex items agar selalu memenuhi flex container.
